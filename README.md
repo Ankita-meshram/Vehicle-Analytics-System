@@ -36,6 +36,9 @@ The system processes traffic videos and displays vehicle detection results throu
 - JavaScript
 - CSS
 
+## Screenshots
+<img width="959" height="607" alt="image" src="https://github.com/user-attachments/assets/71b31c1d-8308-421e-9812-c27e36371410" />
+
 ## Project Structure
 
 ```text
